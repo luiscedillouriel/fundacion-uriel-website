@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fundación Uriel | Quienes sómos</title>
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon" />
+    <link href="./css/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body>
+    <div class="container mx-auto flex justify-center lg:justify-start p-5">
+      <a href="index.html#top">
+        <img
+          src="./img/logo-head.svg"
+          class="w-[100px]"
+          alt="Logo fundación uriel"
+        />
+      </a>
+    </div>
+
+    <header class="flex flex-col sticky top-0 bg-white z-10" onclick="">
+      <div class="bg-[var(--primary)]">
+        <nav class="text-white w-full container mx-auto p-5 flex">
+          <i class="fas fa-bars ml-5 lg:!hidden" onclick="openSidenav()"></i>
+
+          <div
+            id="sidenav"
+            class="ml-auto fixed lg:relative top-0 -left-80 lg:left-auto w-80 h-full lg:h-fit lg:w-fit bg-[var(--primary)] md:flex shadow-2xl lg:shadow-none p-4 lg:p-0 z-20 transition-all"
+          >
+            <i
+              class="fas fa-times absolute right-4 top-4 flex lg:hidden"
+              onclick="closeSidenav()"
+            ></i>
+
+            <img
+              src="../img/logo-fundacion-uriel-white.svg"
+              alt=""
+              class="w-3xs lg:hidden"
+            />
+
+            <ul class="menu flex flex-col md:flex-row gap-x-5">
+              <li class="p-3 md:p-0">
+                <a href="index.html#top" onclick="closeSidenav()"> Inicio </a>
+              </li>
+
+              <li class="p-3 md:p-0 relative cursor-pointer has-submenu">
+                Nosotros
+                <i class="fas fa-chevron-down !hidden lg:!inline-block"></i>
+
+                <ul
+                  class="submenu bg-[var(--primary)] w-full lg:min-w-[250px] rounded-lg lg:top-10 relative lg:absolute lg:transition-opacity lg:opacity-0 duration-300"
+                >
+                  <li
+                    class="py-3 lg:p-3 hover:bg-[var(--secondary)] transition-all cursor-pointer"
+                    onclick="window.location.href = 'quienes-somos.html'; closeSidenav();"
+                  >
+                    <a> ¿Quiénes somos? </a>
+                  </li>
+                  <li
+                    class="py-3 lg:p-3 hover:bg-[var(--secondary)] transition-all cursor-pointer"
+                    onclick="window.location.href = 'index.html#acerca'; closeSidenav();"
+                  >
+                    <a> Acerca de nosotros </a>
+                  </li>
+                  <li
+                    class="py-3 lg:p-3 hover:bg-[var(--secondary)] transition-all cursor-pointer"
+                    onclick="window.location.href = 'transparencia.html'; closeSidenav();"
+                  >
+                    <a> Portal de transparencia </a>
+                  </li>
+                  <li
+                    class="py-3 lg:p-3 hover:bg-[var(--secondary)] transition-all cursor-pointer"
+                    onclick="window.location.href = 'galeria.html'; closeSidenav();"
+                  >
+                    <a>Galería </a>
+                  </li>
+                  <li
+                    class="py-3 lg:p-3 hover:bg-[var(--secondary)] transition-all cursor-pointer"
+                    onclick="window.location.href = 'index.html#reconocimientos'; closeSidenav();"
+                  >
+                    <a> Reconocimientos </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="p-3 md:p-0">
+                <a href="index.html#servicios" onclick="closeSidenav()">
+                  Programas
+                </a>
+              </li>
+
+              <li class="p-3 md:p-0 relative cursor-pointer has-submenu">
+                Tratamientos
+                <i class="fas fa-chevron-down !hidden lg:!inline-block"></i>
+
+                <ul
+                  class="submenu bg-[var(--primary)] w-full lg:min-w-[250px] rounded-lg lg:top-10 relative lg:absolute lg:transition-opacity lg:opacity-0 duration-300"
+                >
+                  <li
+                    class="py-3 lg:p-3 hover:bg-[var(--secondary)] transition-all cursor-pointer"
+                    onclick="window.location.href = 'tratamiento-laser-co2.html'; closeSidenav();"
+                  >
+                    <a> Tratamiento Laser CO2 </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="p-3 md:p-0">
+                <a href="index.html#labor" onclick="closeSidenav()">
+                  Nuestra Labor
+                </a>
+              </li>
+              <li class="p-3 md:p-0">
+                <a href="cursos-y-tutoriales.html" onclick="closeSidenav()">
+                  Cursos y tutoriales
+                </a>
+              </li>
+              <li class="p-3 md:p-0">
+                <a href="index.html#contacto" onclick="closeSidenav()">
+                  Contacto
+                </a>
+              </li>
+              <li class="relative mx-10 hidden lg:flex">
+                <button
+                  onclick="openPaypalPopup(event)"
+                  class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-[var(--secondary)] text-white rounded-full flex items-center justify-center p-5 hover:cursor-pointer hover:scale-110 transition-all"
+                >
+                  Donar
+                </button>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container mx-auto py-10 px-10">
+      <div class="flex justify-between mb-10">
+        <div class="flex items-center w-1/2">
+          <img
+            src="./img/flower.svg"
+            class="w-10 lg:w-auto top-1 relative"
+            alt=""
+          />
+          <h1
+            class="text-left text-[var(--secondary)] text-4xl lg:text-6xl font-bold leading-7 lg:leading-14 mr-4"
+          >
+            <small
+              class="text-[var(--primary)] text-2xl lg:text-4xl font-normal"
+              >¿Quiénes
+            </small>
+            <br />
+            Sómos?
+          </h1>
+        </div>
+
+        <div class="flex justify-end items-end w-1/2">
+          <h2
+            class="text-4xl lg:text-6xl font-bold text-[var(--secondary)] leading-4 lg:leading-7 text-right"
+          >
+            <span id="contador">0</span>
+            <b class="text-[var(--primary)] text-2xl lg:text-4xl"
+              >beneficiarios</b
+            >
+          </h2>
+        </div>
+      </div>
+
+      <p class="mb-4">
+        Somos una institución de asistencia privada dedicad a la atención,
+        canalización y prevención de niños con quemaduras principalmente en el
+        Estado de México.
+      </p>
+
+      <p class="mb-10">
+        Además, somos donataria nacional e internacional autorizado, certificado
+        por JAPEM, (Junta de asistencia Privada del Estado de México), con
+        registrado en STPYS como capacitador externo. Fuimos honrados con el
+        Premio Estatal Altruismo en 2022, y nuestro estatus consultivo ante las
+        Naciones Unidas nos ubica entre las 64 organizaciones mexicanas que
+        gozan de esta distinción. Misión Atender a niños, niñas y adolescentes,
+        principalmente con quemaduras o secuelas, canalizarlos a instancias
+        especializadas en México o el extranjero, que cuenten con el tratamiento
+        adecuado y oportuno, promover la cultura de la prevención y capacitar al
+        mayor número de personal médico de emergencias para la correcta atención
+        del paciente quemado. Visión Llegar a ser una institución fuerte,
+        consolidada y de referente en la atención y canalización de niños con
+        quemaduras, así como fuente de consulta en la prevención de quemaduras.
+      </p>
+
+      <div class="flex flex-col lg:flex-row gap-5 mb-5">
+        <div class="w-full lg:w-1/2">
+          <h2 class="text-3xl font-bold text-[var(--secondary)]">Mision</h2>
+          <p>
+            Brindar atención a niños, niñas y adolescentes, principalmente
+            aquellos con quemaduras o secuelas, canalizándolos a instituciones
+            especializadas en México o el extranjero que ofrezcan el tratamiento
+            adecuado y oportuno. Además, promovemos una cultura de prevención y
+            capacitamos al personal médico de emergencias para garantizar una
+            atención correcta y oportuna al paciente quemado.
+          </p>
+        </div>
+        <div class="w-full lg:w-1/2">
+          <h2 class="text-3xl font-bold text-[var(--secondary)]">Visión</h2>
+          <p>
+            Convertirnos en una institución sólida y reconocida, líder en la
+            atención y canalización de niños con quemaduras. Aspiramos a ser una
+            <b>referencia confiable </b> y una fuente clave de consulta para la
+            prevención de quemaduras.
+          </p>
+        </div>
+      </div>
+
+      <img
+        src="img/patronato.png"
+        class="w-full rounded-xl"
+        alt="Foto del patronato con todos sus integrantes"
+      />
+    </main>
+
+    <section class="container mx-auto flex flex-col lg:flex-row px-10">
+      <div class="w-full lg:w-6/12">
+        <h2 class="text-3xl font-bold text-[var(--secondary)]">Patronato:</h2>
+        <p class="mb-5">
+          <b>LDG. M. Patricia Carreño Salinas</b><br />
+          Presidenta Fundadora
+        </p>
+
+        <p class="mb-5">
+          <b> Lic. Sebastían Yakín Millán Carreño </b><br />
+          Secretario General y Representante ante la ONU
+        </p>
+
+        <p class="mb-5">
+          <b> Alma R. Pantel</b><br />
+          Tesorera
+        </p>
+
+        <p class="mb-5">
+          <b> Miltón Muñoz Carcini</b><br />
+          Patronato
+        </p>
+
+        <p class="mb-5">
+          <b> Margarita Yeo Ruíz</b><br />
+          Patronato
+        </p>
+
+        <p class="mb-5">
+          <b> LCP. Miguel Ángel Jiménez Pérez</b><br />
+          Contador General
+        </p>
+      </div>
+
+      <div class="w-full lg:w-6/12">
+        <h2 class="text-3xl font-bold text-[var(--secondary)]">
+          Colaboradores:
+        </h2>
+        <p class="mb-5">
+          <b>Dr. Omar Avilés Gutiérrez</b><br />
+          Coordinador Médico
+        </p>
+
+        <p class="mb-5">
+          <b> Lic. Miriam Alejandra Rocha Calalpa </b><br />
+          Coordinadora Legal
+        </p>
+
+        <p class="mb-5">
+          <b>Lic. Luis Arturo Cedillo Colín</b><br />
+          Coordinador de Imagen
+        </p>
+
+        <p class="mb-5">
+          <b>Mtra. Claudia Castillo Parra</b><br />
+          Coordinadora de Psicología
+        </p>
+
+        <p class="mb-5">
+          <b> Jesica Abigail Mondragón Peralta</b><br />
+          Relaciones Públicas
+        </p>
+
+        <p class="mb-5">
+          <b> Gerardo Carreño Salinas</b><br />
+          Programas Asistenciales
+        </p>
+      </div>
+    </section>
+
+    <section class="relative h-[400px]">
+      <img
+        src="./img/cloud.png"
+        alt=""
+        class="bottom-0 right-0 -z-10 w-[500px] absolute floating-image"
+      />
+    </section>
+
+    <footer id="footer" class="bg-[var(--primary)] text-white relative pt-20">
+      <div
+        class="container mx-auto flex flex-col lg:flex-row justify-center gap-20"
+      >
+        <div
+          class="w-full lg:w-5/12 flex justify-center flex-col px-10 lg:px-0"
+        >
+          <img
+            src="../img/logo-fundacion-uriel-white.svg"
+            class="w-8/12 mb-5"
+            alt=""
+          />
+
+          <p class="text-justify text-base">
+            En Fundación Uriel, trabajamos todos los días
+            para prevenir y combatir las quemaduras, protegiendo la salud y el
+            bienestar de los más pequeños. Gracias a la colaboración de aliados
+            y la solidaridad de quienes nos apoyan, seguimos dando pasos hacia
+            un futuro más seguro y libre de quemaduras.
+          </p>
+
+          <div class="mt-10">
+            <a href="transparencia.html" class="text-base font-bold underline"
+              >Portal de transparencia</a
+            >
+          </div>
+        </div>
+
+        <div class="w-full lg:w-5/12 text-base px-10 lg:px-0">
+          <p class="mb-4"><b>Síguenos en :</b></p>
+
+          <div class="flex gap-5 mb-4">
+            <a
+              href="https://www.facebook.com/Fundacionquemaduras"
+              target="_blank"
+            >
+              <img src="../img/facebook.svg" width="40" alt="" />
+            </a>
+            <a
+              href="https://www.instagram.com/urieliap?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+              target="_blank"
+            >
+              <img src="../img/instagram.svg" width="40" alt="" />
+            </a>
+
+            <a href="https://x.com/URIELIAP">
+              <img src="../img/x.svg" width="40" alt="" />
+            </a>
+
+            <a href=" https://www.tiktok.com/@fundacionurielstiches">
+              <img src="../img/tiktok.svg" width="40" alt="Tik Tok" />
+            </a>
+
+            <a href="https://www.youtube.com/@urieliap7931">
+              <img src="../img/youtube.svg" width="40" alt="Tik Tok" />
+            </a>
+
+            <a
+              href="https://www.linkedin.com/company/fundaci%C3%B3n-uriel-iap/"
+            >
+              <img src="../img/linkedin.svg" width="40" alt="Tik Tok" />
+            </a>
+          </div>
+
+          <p class="mb-4">
+            <b> Dirección:</b> <br />
+            Trompeleros 231, Villa de las Flores, Coacalco, Estado de México,
+            C.P. 55710
+          </p>
+          <p class="mb-4">
+            <b> División Estética:</b> <br />
+            Pasaje Allede, Ignacio Allende No 20, Local 4, Zacuautitla,
+            Coacalco, Estado de México.
+          </p>
+
+          <p class="mb-4">
+            <b>Teléfono:</b> <br />
+            55 5885 1426 | 55 4613 6656
+          </p>
+
+          <p>
+            <b>Correo: </b> <br />
+            contacto@fundacionuriel.org
+          </p>
+        </div>
+      </div>
+      <div>
+        <p class="bg-[#485683] p-3 !text-center text-sm mt-10">
+          Todos los derechos reservados Fundación Uriel 2025
+        </p>
+      </div>
+    </footer>
+    <article
+      id="donateCard"
+      class="fixed right-[-450px] top-20 bg-white rounded-l-2xl p-6 w-[450px] z-20 shadow-lg border border-gray-400 transition-all"
+    >
+      <i
+        class="fas fa-times absolute right-4 top-4 flex cursor-pointer"
+        onclick="hideDonate()"
+      ></i>
+      <h1
+        class="text-left text-[var(--secondary)] text-4xl lg:text-6xl font-bold leading-7 lg:leading-14 mr-4"
+      >
+        <small class="text-[var(--primary)] text-2xl lg:text-4xl font-normal"
+          >Únete a
+        </small>
+        <br />
+        la historia
+      </h1>
+
+      <p class="text-xl py-10">
+        Se el ángel en la vida de algún paciente, ayúdalo a su pronta
+        recuperación.
+      </p>
+
+      <div class="flex justify-center">
+        <a
+          href="https://www.paypal.com/donate?hosted_button_id=EFHsZBE47tpNRDWnzJMbRcSzPxrPGyrZIyXyZgO_uQzi9fhLumuI9h7zr0nEk1U0RqcmR8YNdwgcevsa"
+          target="_blank"
+          class="btn-secondary max-w-[20rem] mx-auto mb-10"
+        >
+          <i class="fas fa-heart"></i> Donar
+        </a>
+      </div>
+
+      <img src="img/cards.png" class="mx-auto" alt="" />
+
+      <p class="text-xl py-10">
+        O también puedes apoyarnos atreves de la cuenta de banco:
+      </p>
+
+      <b class="pb-10">CITIBANAMEX 7012 8834646</b>
+
+      <p>y seguir apoyando a nuestros beneficiarios.</p>
+    </article>
+
+    <a
+      id="btnUp"
+      href="#top"
+      class="hidden fixed bottom-4 right-4 bg-[var(--secondary)] text-white px-4 py-2 rounded-full shadow-lg hover:bg-pink-600 transition"
+    >
+      <i class="fas fa-angle-double-up"></i>
+    </a>
+
+    <script
+      src="https://kit.fontawesome.com/a397555a77.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/index.js"></script>
+    <script src="js/somos.js"></script>
+  </body>
+</html>
